@@ -75,7 +75,7 @@ private class TouchPad(context: android.content.Context, val changed:(Float,Floa
         super.onDraw(c)
         val p=android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG)
         p.color=0x55333333; c.drawCircle(width/2f,height/2f, min(width,height)*.44f,p)
-        p.color=0x99eeeeee; c.drawCircle(cx.takeIf{it>0}?:width/2f,cy.takeIf{it>0}?:height/2f, min(width,height)*.18f,p)
+        p.color=0x99eeeeee.toInt(); c.drawCircle(cx.takeIf{it>0}?:width/2f,cy.takeIf{it>0}?:height/2f, min(width,height)*.18f,p)
     }
     override fun onTouchEvent(e:MotionEvent):Boolean {
         val x=e.x-width/2f; val y=e.y-height/2f
