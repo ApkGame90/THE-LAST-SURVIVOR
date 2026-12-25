@@ -1,0 +1,92 @@
+[
+  {
+    "path": "app/src/main/assets/models/characters/TacticalSurvivalHorrorMaleCharacter.fbx",
+    "size_bytes": 5691116,
+    "sha256": "4545099f705c09a4f4618baa725a69a43018dc6b5ff2b7ee7bb18c115d8355f4"
+  },
+  {
+    "path": "app/src/main/assets/models/characters/hiker-rigged.glb",
+    "size_bytes": 14515332,
+    "sha256": "1235034c1d7224aeba9a51fe528bf80a19cd37ba67a8897a4a07d8781b96fbb1"
+  },
+  {
+    "path": "app/src/main/assets/models/environment/abandoned-apartment-building.glb",
+    "size_bytes": 3354812,
+    "sha256": "1cdf8682d3b696b14e87a973a019a7b726d836db2f576807e10a7d35c270d8cb"
+  },
+  {
+    "path": "app/src/main/assets/models/environment/abandoned-city-block.glb",
+    "size_bytes": 2547016,
+    "sha256": "e8aab4d11b96732db0b78771598072227f9fef589faa3919c8b00b6b17867be6"
+  },
+  {
+    "path": "app/src/main/assets/models/environment/uploaded_environment_model_01.glb",
+    "size_bytes": 3603828,
+    "sha256": "b9f2493c66d9a48c7cf283a8c928667eae7bc26bc5a23674024774bf5fa5339f"
+  },
+  {
+    "path": "app/src/main/assets/models/environment/uploaded_environment_model_02.glb",
+    "size_bytes": 2665696,
+    "sha256": "0b9b17380cfc1484588c48b13c199d5c6c1f208854cba50c62889cc38b8e8ebc"
+  },
+  {
+    "path": "app/src/main/assets/models/environment/uploaded_environment_model_03.glb",
+    "size_bytes": 4088724,
+    "sha256": "d0b3446c66f128961914113edb0373e9aae5ffc22a43c2b304e0c3a281745514"
+  },
+  {
+    "path": "app/src/main/assets/models/environment/uploaded_environment_model_04.glb",
+    "size_bytes": 2930660,
+    "sha256": "af69cd413b10e1a79c7de7e634545bf8bd560215366004a09c6ba824b370ad87"
+  },
+  {
+    "path": "app/src/main/assets/models/environment/uploaded_environment_model_05.glb",
+    "size_bytes": 2593324,
+    "sha256": "721ba591b4b4e268d6542500e64869c50132f75a51d38f130ba86116369b9f06"
+  },
+  {
+    "path": "app/src/main/assets/models/environment/uploaded_environment_model_06.glb",
+    "size_bytes": 2647080,
+    "sha256": "8c903c848392a050cb67371bbefd88088981308312cbf0ea810cc987eb9a3b06"
+  },
+  {
+    "path": "app/src/main/assets/models/environment/uploaded_environment_model_07.glb",
+    "size_bytes": 3330164,
+    "sha256": "6caa814b9d102731aad4a0f5d785516bb0ec2ec1f50fb501b283d8de76617ec5"
+  },
+  {
+    "path": "app/src/main/assets/models/vehicles/car_free_01/Car_Free_01.zip",
+    "size_bytes": 9536117,
+    "sha256": "4d85c2c13877cc260d3f81068e12c71b203663586332debe7b7fb79acd1646f1"
+  },
+  {
+    "path": "app/src/main/assets/models/vehicles/car_free_01/extracted/Car_Free_01/Car_Free_01.blend",
+    "size_bytes": 3136582,
+    "sha256": "666b0d11305d4dda897bb89507b57ade45d8b92712c93d6cfb96abab140e48fa"
+  },
+  {
+    "path": "app/src/main/assets/models/vehicles/car_free_01/extracted/Car_Free_01/Car_Free_01.fbx",
+    "size_bytes": 1010572,
+    "sha256": "2b36b8a18541bc99b60f563af4436cab9548e59af4b068cb1cc759fbd0dd7929"
+  },
+  {
+    "path": "app/src/main/assets/models/vehicles/car_free_01/extracted/Car_Free_01/Car_Free_01_Texture.png",
+    "size_bytes": 7639402,
+    "sha256": "78489d9123a09200e6965e6543cc3b20685d4992949fd4ea00eb04390880165b"
+  },
+  {
+    "path": "app/src/main/assets/models/vehicles/offroad_truck/offroad_truck.obj",
+    "size_bytes": 8612982,
+    "sha256": "2bd207cce3cbfcd92ce9df332182bdb227e681780f3dfb99604863c0ef411718"
+  },
+  {
+    "path": "app/src/main/assets/models/zombies/zombie_0716023146_texture.obj",
+    "size_bytes": 16692957,
+    "sha256": "e4ffb24234cf306804475d4592cb9b749eb9272087dece2a26f02c5cba951927"
+  },
+  {
+    "path": "app/src/main/assets/models/characters/hiker-static.obj",
+    "size_bytes": 23675833,
+    "sha256": "efa6304cf691dc8d5e1f53fbd8e147c2783009f781c2160b674707e8d18d9c16"
+  }
+]
